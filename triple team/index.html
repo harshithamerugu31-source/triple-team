@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>GruhaBuddy AI</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<h1>🏡 GruhaBuddy AI Interior Designer</h1>
+
+<div class="box">
+
+<form method="POST">
+
+<label>Select Room</label>
+
+<select name="room">
+<option>Living Room</option>
+<option>Bedroom</option>
+<option>Kitchen</option>
+</select>
+
+<label>Select Style</label>
+
+<select name="style">
+<option>Modern</option>
+<option>Luxury</option>
+<option>Minimal</option>
+</select>
+
+<button type="submit">Generate Design</button>
+
+</form>
+
+<h3>Design Suggestion</h3>
+
+<p>{{ suggestion }}</p>
+
+</div>
+
+</body>
+</html>
